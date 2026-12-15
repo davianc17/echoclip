@@ -99,6 +99,45 @@ Audio data is processed locally using the lightweight Vosk English speech recogn
 
 This implementation serves as the foundation for the proposed wearable captioning system.
 
+## Running the Speech Recognition Prototype
+
+### Install Dependencies
+
+    sudo apt update
+    sudo apt install python3-venv python3-dev portaudio19-dev
+
+Create a Python virtual environment:
+
+    python3 -m venv .venv
+    source .venv/bin/activate
+
+Install Python dependencies:
+
+    pip install -r requirements.txt
+
+### Download the Speech Recognition Model
+
+Download the lightweight English model,
+vosk-model-small-en-us-0.15, from:
+
+https://alphacephei.com/vosk/models
+
+Extract the model into the project directory.
+
+### Run the Program
+
+Connect a compatible microphone and execute:
+
+    python3 test_speech.py
+
+Recognized speech will appear in the terminal.
+
+Press Ctrl+C to stop the program.
+
+Note: These instructions describe the reconstructed
+speech recognition implementation. Hardware and
+operating system configurations may vary.
+
 ## Engineering Challenges
 
 - Configuring speech recognition dependencies on embedded hardware.
